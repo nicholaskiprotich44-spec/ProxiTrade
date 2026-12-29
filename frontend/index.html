@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProxiTrade</title>
+    <meta name="description" content="ProxiTrade: find and list items near you, chat with sellers and meet locally to close deals." />
+    <meta name="theme-color" content="#020617" />
+
+    <!-- Tab icon (the ProxiTrade pin) -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Applies the saved light/dark theme before the page is drawn (no flash) -->
+    <script>
+      try {
+        var light = localStorage.getItem('pt-theme') === 'light';
+        var root = document.documentElement;
+        if (light) root.classList.add('pt-light');
+        root.style.backgroundColor = light ? '#f1f5f3' : '#020617';
+        root.style.colorScheme = light ? 'light' : 'dark';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

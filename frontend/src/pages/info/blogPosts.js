@@ -1,0 +1,76 @@
+// Blog posts. To add one, copy an object, change the slug, and write paragraphs in `body`.
+// A body entry is a string (paragraph) or { h: 'Sub heading' } or { list: ['a', 'b'] }.
+export const POSTS = [
+  {
+    slug: 'spot-a-good-second-hand-deal',
+    title: 'How to spot a good second-hand deal',
+    summary: 'A short checklist to separate a real bargain from an expensive mistake.',
+    tag: 'Buying tips', read: 4,
+    body: [
+      'A low price is only a good deal if the item works and lasts. Before you message a seller, spend two minutes on these checks.',
+      { h: 'Compare with the price new' },
+      'Every ProxiTrade listing shows the original price next to the resale price. As a rough guide, items that are well below new but in good condition are the sweet spot. If something is almost as expensive as new, keep looking. If it is suspiciously cheap, ask why.',
+      { h: 'Read the whole listing' },
+      'Look at the condition, the age in months and the description. Good sellers mention scratches, missing parts and repairs. A listing with one vague line and one blurry photo is a warning sign.',
+      { h: 'Ask the right questions' },
+      { list: ['Why are you selling it?', 'Has it ever been repaired?', 'Does it come with the charger, box or warranty?', 'Can I test it before paying?'] },
+      { h: 'Check the seller' },
+      'Open the seller profile. Ratings, items sold and how quickly they reply tell you a lot about who you are dealing with.',
+      { h: 'Watch the price' },
+      'Not sure yet? Tap the bell on a listing to watch it. If the seller lowers the price, you get an alert straight away.',
+    ],
+  },
+  {
+    slug: 'photograph-items-that-sell',
+    title: 'Five photo tips that help your items sell faster',
+    summary: 'You only need a phone and some daylight.',
+    tag: 'Selling tips', read: 3,
+    body: [
+      'Buyers decide in seconds. Clear photos are the cheapest way to make your listing stand out, and you can take them on any phone.',
+      { list: [
+        'Use daylight. Stand near a window or take the item outside, and avoid the flash.',
+        'Wipe the item down and clear the background. A plain wall or floor works well.',
+        'Take every side, then close-ups of labels, ports and anything damaged.',
+        'Hold the phone steady and tap the screen to focus before you shoot.',
+        'Put your best photo first, because it is the one buyers see in the grid.',
+      ] },
+      'Showing scratches honestly saves time for everybody. Buyers who see the damage in the photos are far less likely to haggle or walk away at the meeting.',
+      'ProxiTrade accepts up to 5 photos per listing in JPG, PNG or WEBP format, each under 5MB.',
+    ],
+  },
+  {
+    slug: 'meet-buyers-and-sellers-safely',
+    title: 'Meeting a buyer or seller? Stay safe',
+    summary: 'Simple habits that keep local trading safe for everyone.',
+    tag: 'Safety', read: 3,
+    body: [
+      'Most trades go smoothly, and a few simple habits keep it that way.',
+      { list: [
+        'Meet in a busy public place in daylight, such as a shopping centre or a petrol station.',
+        'Tell a friend or family member where you are going and who you are meeting.',
+        'Keep the chat on ProxiTrade until you meet, so there is a record of what was agreed.',
+        'Check the item properly before you pay, and switch it on if it needs power.',
+        'Sellers: confirm the payment has arrived before you hand the item over.',
+        'Never share your PIN, passwords or payment confirmation codes.',
+      ] },
+      'If something feels wrong, you can walk away. A deal is never worth taking a risk for. If someone behaves badly, use the Contact us page to report them.',
+    ],
+  },
+  {
+    slug: 'how-price-drop-alerts-work',
+    title: 'How price drop alerts work',
+    summary: 'Watch an item once and let the price come to you.',
+    tag: 'Product', read: 2,
+    body: [
+      'Found something you like, but the price is a bit high? You do not have to keep checking back.',
+      { h: 'Watch an item' },
+      'Tap the bell on any listing. You can find your watched items on the Price drop alerts page, linked from the footer.',
+      { h: 'Get told when it drops' },
+      'When the seller lowers the price, you get an alert showing the old price, the new price and how much you save. Items that have just been reduced also appear in the Price drops section on the Home page.',
+      { h: 'Set how much of a drop matters' },
+      'On the alerts page you can choose the smallest price cut you want to hear about, so you are not bothered by tiny changes.',
+      { h: 'Sellers' },
+      'If an item is not selling, lowering the price is the quickest way to get buyers interested again. Everyone watching it is told straight away.',
+    ],
+  },
+];
